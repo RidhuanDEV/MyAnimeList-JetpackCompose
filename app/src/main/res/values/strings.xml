@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">MyAnimeList</string>
+    <string name="start">Start</string>
+    <string name="anime_name">Nama Pahlawan</string>
+    <string name="genre">Genre : </string>
+
+    <string name="about">About Me</string>
+    <string name="search_anime">Cari Anime…</string>
+    <string name="unknown">Unknown</string>
+    <string name="profile_name">Name : Rdhuan Rangga Kusuma</string>
+    <string name="email">Email : Ridhuankeren@gmail.com</string>
+    <string name="city">City : Bogor</string>
+
+    <string name="episodes_label">Episodes : %s</string>
+    <string name="year_label">Year : %s</string>
+    <string name="synopsis_label">Synopsis : %s</string>
+
+</resources>
