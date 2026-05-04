@@ -1,6 +1,5 @@
 package com.dicoding.myanimelist.ui.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
@@ -11,12 +10,18 @@ import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
 
+/**
+ * Dark color scheme configuration for the application.
+ */
 private val DarkColorScheme = darkColorScheme(
     primary = Purple80,
     secondary = PurpleGrey80,
     tertiary = Pink80
 )
 
+/**
+ * Light color scheme configuration for the application.
+ */
 private val LightColorScheme = lightColorScheme(
     primary = Purple40,
     secondary = PurpleGrey40,
@@ -33,6 +38,13 @@ private val LightColorScheme = lightColorScheme(
     */
 )
 
+/**
+ * Custom Material 3 theme for the MyAnimeList application.
+ *
+ * @param darkTheme Whether to use the dark color scheme. Defaults to the system setting.
+ * @param dynamicColor Whether to use dynamic color (Android 12+). Defaults to true.
+ * @param content The composable content to which this theme will be applied.
+ */
 @Composable
 fun MyAnimeListTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
